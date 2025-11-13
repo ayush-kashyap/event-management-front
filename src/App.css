@@ -1,0 +1,18 @@
+
+body{
+  margin: 0;
+}
+.siderLogo{
+  transition: all linear 0.2s;
+}
+.dashboardContainer{
+
+  /*height: 88vh;*/
+
+}
+
+.cardTitle{
+  color: var(--primary) ;
+  font-weight: bold;
+  font-size: 18px;
+}
